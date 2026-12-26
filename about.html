@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | techit.</title>
+  <meta name="claude:search" content="About the techit demonstration tech shop: what it does, its services, mission and vision.">
+  <meta name="description" content="About the techit demonstration tech shop: what it does, its services, mission and vision.">
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="module" src="js/pages/about.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header></header>
+  <main id="main">
+    <noscript><p class="page-head wrap">This shop needs JavaScript. <a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></p></noscript>
+    <header class="page-head">
+      <div class="wrap">
+        <h1><span class="line-mask"><span>About techit</span></span></h1>
+        <p>A neighbourhood electronics shop for people who want good tech without the jargon.</p>
+      </div>
+    </header>
+    <section class="section" aria-labelledby="who-title">
+      <div class="wrap stack">
+        <h2 id="who-title">Who we are</h2>
+        <p>techit is an electronics shop in Nairobi selling laptops, smartphones and earpieces. Students, families and small businesses come to us for honest advice and devices that suit their budget.</p>
+      </div>
+    </section>
+    <section class="section section--mist" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title" class="section__head">What we do</h2>
+        <ul class="grid services">
+          <li class="card stack"><h3>Device sales</h3><p>Laptops, phones and earpieces, checked before they leave the shop.</p></li>
+          <li class="card stack"><h3>Set-up and data transfer</h3><p>We move your contacts, photos and files and get your apps working.</p></li>
+          <li class="card stack"><h3>Repairs and support</h3><p>Screens, batteries, software faults and warranty questions.</p></li>
+          <li class="card stack"><h3>Delivery</h3><p>Order online and receive your device at home or at work.</p></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section" aria-label="Mission and vision">
+      <div class="wrap grid">
+        <article class="card stack"><h2>Our mission</h2><p>To make reliable technology affordable and easy to choose, and to stand by every customer after the sale.</p></article>
+        <article class="card stack"><h2>Our vision</h2><p>A community where everyone has the tools to learn, work and stay connected.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-footer></footer>
+  <script>
+    // Modules cannot load from a double-clicked file; say how to open the site.
+    if (location.protocol === "file:") document.body.insertAdjacentHTML("afterbegin", '<p style="padding:1rem;background:#ffc83d">Open this site with a local server (see README.md).</p>');
+  </script>
+</body>
+</html>

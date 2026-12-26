@@ -1,0 +1,13 @@
+/* Reveal with masks. Content is only hidden when JavaScript is running. */
+.line-mask { display: block; overflow: hidden; padding-bottom: .08em; margin-bottom: -.08em; }
+.line-mask > span { display: block; animation: rise .9s var(--ease-out) both; }
+.line-mask + .line-mask > span { animation-delay: .12s; }
+@keyframes rise { from { transform: translateY(110%); } }
+@keyframes unmask { from { clip-path: inset(0 50% 0 50% round 999px); } to { clip-path: inset(0 0 0 0 round 999px); } }
+.js [data-reveal] { clip-path: inset(0 0 100% 0); transition: clip-path .9s var(--ease-out); }
+.js [data-reveal].is-revealed { clip-path: inset(-10% -10% -10% -10%); }
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  @view-transition { navigation: none; }
+}

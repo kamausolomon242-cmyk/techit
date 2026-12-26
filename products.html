@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | techit.</title>
+  <meta name="claude:search" content="Browse sample laptops, smartphones and earpieces in the techit demonstration shop, with prices in Kenyan shillings.">
+  <meta name="description" content="Browse sample laptops, smartphones and earpieces in the techit demonstration shop, with prices in Kenyan shillings.">
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="module" src="js/pages/products.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header></header>
+  <main id="main">
+    <noscript><p class="page-head wrap">This shop needs JavaScript. <a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></p></noscript>
+    <header class="page-head">
+      <div class="wrap">
+        <h1><span class="line-mask"><span>Products</span></span></h1>
+        <p>Indicative prices in Kenyan shillings.</p>
+      </div>
+    </header>
+    <section class="section" aria-labelledby="list-title">
+      <div class="wrap stack">
+        <h2 id="list-title" class="sr-only">Product list</h2>
+        <div><div class="segmented" id="filters" role="group" aria-label="Filter by category"></div></div>
+        <p class="sr-only" role="status" id="result-count"></p>
+        <div class="grid" id="product-list"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-footer></footer>
+  <script>
+    // Modules cannot load from a double-clicked file; say how to open the site.
+    if (location.protocol === "file:") document.body.insertAdjacentHTML("afterbegin", '<p style="padding:1rem;background:#ffc83d">Open this site with a local server (see README.md).</p>');
+  </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment | techit.</title>
+  <meta name="claude:search" content="The payment screen of the techit demonstration shop with M-Pesa, card and cash on delivery. No real payment is taken.">
+  <meta name="description" content="The payment screen of the techit demonstration shop with M-Pesa, card and cash on delivery. No real payment is taken.">
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="module" src="js/pages/checkout.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header></header>
+  <main id="main">
+    <noscript><p class="page-head wrap">This shop needs JavaScript. <a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></p></noscript>
+    <header class="page-head">
+      <div class="wrap">
+        <h1><span class="line-mask"><span>Payment</span></span></h1>
+        <p>Choose how to pay. This is a demonstration, so no money moves.</p>
+      </div>
+    </header>
+    <section class="section" aria-label="Payment">
+      <div class="wrap split">
+        <div class="stack">
+          <h2>Payment method</h2>
+          <div><div class="segmented" id="methods" role="group" aria-label="Payment method"></div></div>
+          <div class="stack" id="method-slot"></div>
+          <p class="status" id="pay-status" role="status"></p>
+        </div>
+        <aside class="card summary" aria-label="Amount payable">
+          <p class="summary__total" aria-live="polite"><span>Total payable</span> <strong id="pay-total"></strong></p>
+          <ul id="pay-lines"></ul>
+          <a href="cart.html">Edit cart</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-footer></footer>
+  <script>
+    // Modules cannot load from a double-clicked file; say how to open the site.
+    if (location.protocol === "file:") document.body.insertAdjacentHTML("afterbegin", '<p style="padding:1rem;background:#ffc83d">Open this site with a local server (see README.md).</p>');
+  </script>
+</body>
+</html>

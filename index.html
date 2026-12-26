@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>techit. | Laptops, phones and earpieces</title>
+  <meta name="claude:search" content="techit is a demonstration tech shop for laptops, smartphones and earpieces, with a cart and an M-Pesa payment screen. It has a light green hero and drifting contour lines.">
+  <meta name="description" content="techit is a demonstration tech shop for laptops, smartphones and earpieces, with a cart and an M-Pesa payment screen. It has a light green hero and drifting contour lines.">
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="module" src="js/pages/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header></header>
+  <main id="main">
+    <noscript><p class="page-head wrap">This shop needs JavaScript. <a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></p></noscript>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__copy">
+        <p class="tag">Laptops, phones and earpieces</p>
+        <h1 id="hero-title"><span class="line-mask"><span>Let us</span></span> <span class="line-mask"><span>techit.</span></span></h1>
+        <p>Tell us what you do all day. We help you pick the right device, set it up and keep it running.</p>
+        <p><a class="btn btn--moss" href="products.html">Shop products</a></p>
+      </div>
+      <div class="hero__art">
+        <img src="assets/img/hero.svg" alt="A laptop, a smartphone and earbuds on a green hillside drawn with contour lines" width="820" height="620">
+        <a class="glass glass--cart" href="cart.html"><span>Your cart</span><strong id="hero-total">KSh 0</strong></a>
+        <a class="glass glass--pay" href="checkout.html"><span>Pay your way</span><strong>M-Pesa</strong></a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="why-title" class="two-tone"><span>Better tech choices.</span> <span>Easier everyday life.</span></h2>
+          <p>Clear prices, plain advice and help after you buy.</p>
+        </div>
+        <div>
+          <div class="bento" data-reveal>
+            <article class="card"><p class="bento__num" id="count-categories">3</p><div><h3>Product families</h3><p>Laptops, smartphones and earpieces.</p></div></article>
+            <article class="card bento__feature"><p>Your tech.<br>Sorted.</p><img src="assets/img/iphone-17.webp" alt="" width="400" height="300"></article>
+            <article class="card"><p class="bento__num" id="count-payments">3</p><div><h3>Ways to pay</h3><p>M-Pesa, card or cash on delivery.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mist" aria-labelledby="featured-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="featured-title">Featured products</h2>
+          <p>Drag or swipe to browse. Tap a picture to look closer.</p>
+        </div>
+        <div class="rail">
+          <div class="rail__track" id="featured" role="region" aria-label="Featured products" tabindex="0"></div>
+        </div>
+        <div class="rail__controls" id="rail-controls"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" data-footer></footer>
+  <script>
+    // Modules cannot load from a double-clicked file; say how to open the site.
+    if (location.protocol === "file:") document.body.insertAdjacentHTML("afterbegin", '<p style="padding:1rem;background:#ffc83d">Open this site with a local server (see README.md).</p>');
+  </script>
+</body>
+</html>

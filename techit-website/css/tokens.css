@@ -1,0 +1,30 @@
+/* Design tokens: change the look of the whole site from here. */
+@font-face { font-family: "Jakarta"; src: url("../assets/fonts/jakarta.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+:root {
+  --ink: #08090a;
+  --ink-soft: #52584f;
+  --paper: #ffffff;
+  --mist: #f3f5f0;
+  --line: #e1e5da;
+  --sun: #ffc83d;          /* the dot in the logo */
+  --moss: #3f5a23;
+  --sky: #dcebee;
+  --leaf: #dcea9f;
+  --clay: #e7dfdc;
+  --danger: #dc143c;
+
+  --font: "Jakarta", system-ui, sans-serif;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: clamp(1.6rem, 1.2rem + 1.8vw, 2.4rem);
+  --step-3: clamp(2.9rem, 1.4rem + 6.5vw, 6rem);
+
+  --space-1: .5rem;  --space-2: 1rem;  --space-3: 1.5rem;  --space-4: 2.5rem;
+  --space-5: clamp(3.5rem, 8vw, 7rem);
+
+  --radius-s: .75rem;  --radius-m: 1.25rem;  --radius-l: 1.75rem;  --pill: 999px;
+  --shadow: 0 12px 30px -16px rgb(30 45 15 / .35);
+  --ease-glide: cubic-bezier(.3, 1.25, .4, 1);
+  --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --measure: 62ch;         /* readable line length */
+}
